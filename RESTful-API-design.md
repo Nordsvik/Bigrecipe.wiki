@@ -118,12 +118,12 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |RecipeCollection|/api/recipes/|All recipes|
-|RecipeItem|/api/recipes/"<recipe>"/|Single recipe|
-|RecipeIngredientPairing|api/recipes/<recipe>/ingredients/|Ingredients that belong to a recipe|
+|RecipeItem|/api/recipes/\<recipe\>/|Single recipe|
+|RecipeIngredientPairing|api/recipes/\<recipe\>/ingredients/|Ingredients that belong to a recipe|
 |IngredientCollection|/api/ingredients/|All ingredients|
-|IngredientItem|/api/ingredients/<ingredient>/|Single ingredient|
+|IngredientItem|/api/ingredients/\<ingredient\>/|Single ingredient|
 |DrinkCollection|/api/drinks/|All drinks|
-|DrinkItem|/api/<drink>/|Single drink|
+|DrinkItem|/api/\<drink\>/|Single drink|
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -168,13 +168,13 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|RecipeCollection|||||| 
-|RecipeItem||||||  
-|RecipeIngredientPairing||||||  
-|IngredientCollection|||||| 
-|IngredientItem||||||
-|DrinkCollection||||||
-|DrinkItem||||||  
+|RecipeCollection|Gets all recipes with pagination|||Posts a new recipe and returns Location header for the recipe item|| 
+|RecipeItem|Gets single recipe|Edits recipe|||Deletes recipe|  
+|RecipeIngredientPairing|Gets all pairings for a single recipe|||Posts a new ingredient pairing for a recipe|Deletes a pairing from the association table|  
+|IngredientCollection|Gets all ingredients|||Posts a new ingredient and returns Location header for the ingredient item|| 
+|IngredientItem|Gets a single ingredient|Edits ingredient|||Deletes ingredient|
+|DrinkCollection|Gets all drinks|||Posts a new drink and returns Location header for the drink item||
+|DrinkItem|Gets a single drink|Edits drink|||Deletes drink|  
 
 
 
