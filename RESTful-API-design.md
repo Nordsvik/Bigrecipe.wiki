@@ -118,7 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |RecipeCollection|/api/recipes/|All recipes|
-|RecipeItem|/api/recipes/<recipe>/|Single recipe|
+|RecipeItem|/api/recipes/"<recipe>"/|Single recipe|
 |RecipeIngredientPairing|api/recipes/<recipe>/ingredients/|Ingredients that belong to a recipe|
 |IngredientCollection|/api/ingredients/|All ingredients|
 |IngredientItem|/api/ingredients/<ingredient>/|Single ingredient|
