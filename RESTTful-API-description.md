@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: The Bigrecipe API provides a way of defining and structuring food recipes through an interface which provides controls for adding recipes, ingredients and drinks as well as relationships between them. These controls may be used for searching and filtering recipes based on criteria such as ingredients used, their sum caloric value, or finding recipes that pair well with a drink and vice versa. Along with possible concepts added later such as dietary restrictions or umbrella categories for recipes based on courses or cooking methods this API allows the user to define an interactive recipe book that through its relationships provides a method of approaching a user's favorite ingredients or methods of cooking in a new way.
 
 ## Main concepts and relations
 ---
