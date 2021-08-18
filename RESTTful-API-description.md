@@ -141,7 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: The API is built along the concept of recipes, which connects other concepts not through strictly hierarchical means but by being the central resource which connects to all other resources either directly or through association. Multiple Ingredients are typically associated with a given recipe, and a single Drink is paired with a recipe. Recipes have these connections as well as a description and a longer text body describing the cooking process. Ingredients have general information about themselves, an associated unit of measurement and approximate caloric information per unit which is multiplied by the amount of the ingredient in a given recipe resulting in an approximate calorie count for a recipe. Drinks have a description and a boolean which is true for alcoholic drinks allowing for additional filtering options and perhaps leading to non-alcoholic pairing alternatives in future.
 
-![1st Relationship Diagram](https://1drv.ms/u/s!AqK_dC0cpg6KhPdjrgmTIBzP4cagwg)
+![1st Relationship Diagram](uploads/diagram.png)
 
 
 ## API uses
