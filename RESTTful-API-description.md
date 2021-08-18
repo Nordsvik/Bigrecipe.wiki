@@ -225,8 +225,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: Spoonacular seems to provide a food ontology API which has all of this and much more, including wine pairings, automatic special diet recognition and cost breakdowns for recipes apparently based on UPC lookups to name a few. Spoonacular is a REST api.
+On the simpler side there's Mycookbook which parses and stores online recipes and Tasty API which allows for ingredient and recipe lookups from tasty.co.
 
 
 ## Resources allocation
