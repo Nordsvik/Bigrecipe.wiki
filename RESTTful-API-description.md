@@ -181,8 +181,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Case 1: Calorie tracker. The client allows logging of recipes in a calendar and adds the calorie contents of a recipe to logged entries. This would use recipe, ingredient and recipe-ingredient pairing resources to add new recipes, new ingredients and pull calorie contents based on ingredient use in a recipe. Entering ingredient and recipe information may be necessary through these resources.
 
+Case 2: Recipe idea client to minimize food waste or otherwise inspire to use available ingredients. A user could use this client to filter recipes by ingredients they want to use. This client would pull recipe entries with the same id as a recipe in the recipe-ingredient pairings resource whenever a recipe has all specified ingredients. This client would be less likely to require posting functionality and would rely on an existing database of recipes and ingredients.
 
 
 ## Related work
@@ -231,8 +232,4 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Me|3-5h active work| 
