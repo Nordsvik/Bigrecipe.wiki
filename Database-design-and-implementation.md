@@ -108,41 +108,44 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
+Types etc. in SQLAlchemy terms
 
 Recipe
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|NOT NULL||PK|| 
-|drink_id|||||| 
-|name|||||| 
-|description|||||| 
+|id|Integer||||PK| 
+|drink_id|Integer|||ondelete set null|FK drink.id| 
+|name|String|||unique, not null|| 
+|description|String||||| 
+|text|String||Text body of recipe, the recipe itself|not null|| 
 
 Ingredient
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|||Unique|PK| 
-|name|||||| 
-|unit||||||
-|calories|||||| 
+|name|String|||unique, not null|| 
+|unit|String||Unit of measurement for ingredient|not null||
+|calories|Integer|||||
+|description|String|||||
 
 Drink
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|||||| 
-|name|||||| 
-|alcohol||||||
-|description||||||
+|id|Integer||||PK| 
+|name|String|||unique, not null|| 
+|alcohol|Boolean|||not null, default=False||
+|description|String|||||
 
-Recingpairings
+Recingpairings (Association table)
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|recipe_id|||||| 
-|ingredient_id|||||| 
-|amount||||||
+|recipe_id|Integer||||PK, FK(recipe.id)| 
+|ingredient_id|Integer||||PK, FK(ingredient.id)| 
+|amount|Integer||Amount of ingredient in this recipe|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
