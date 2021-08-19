@@ -74,7 +74,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+:pencil2: *This table might serve you as a guide*
+
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|RecipeCollection|Gets all recipes with pagination|||Posts a new recipe and returns Location header for the recipe item|| 
+|RecipeItem|Gets single recipe|Edits recipe|||Deletes recipe|  
+|RecipeIngredientPairing|Gets all pairings for a single recipe|||Posts a new ingredient pairing for a recipe|Deletes a pairing from the association table|  
+|IngredientCollection|Gets all ingredients|||Posts a new ingredient and returns Location header for the ingredient item|| 
+|IngredientItem|Gets a single ingredient|Edits ingredient|||Deletes ingredient|
+|DrinkCollection|Gets all drinks|||Posts a new drink and returns Location header for the drink item||
+|DrinkItem|Gets a single drink|Edits drink|||Deletes drink|  
 
 
 
