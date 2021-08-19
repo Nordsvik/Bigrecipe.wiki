@@ -75,7 +75,6 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: 
-:pencil2: *This table might serve you as a guide*
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
