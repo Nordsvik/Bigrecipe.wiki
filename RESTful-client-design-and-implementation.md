@@ -114,9 +114,10 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+*INSERT API DESCRIPTION*
 
-
+![Use case diagram](uploads/Usecase.png)
 
 ## Client design
 ### GUI layout
@@ -153,7 +154,9 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: 
+
+![GUI sketch](uploads/GUI.jpg)
 
 ### Screen workflow
 
@@ -190,7 +193,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: 
+![Workflow diagram](uploads/GUIFlow.jpg)
 
 ## Client implementation
 
