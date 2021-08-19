@@ -117,7 +117,7 @@ You can get a maximum of 2.0 points in this section:
 :pencil2: 
 *INSERT API DESCRIPTION*
 
-![Use case diagram](uploads/Usecase.png)
+![Use case diagram](uploads/Usecase.jpg)
 
 ## Client design
 ### GUI layout
