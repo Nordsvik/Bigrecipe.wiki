@@ -126,7 +126,8 @@ You can get a maximum of 2.5 points after completing this section.
 |DrinkItem|/api/\<drink\>/|Single drink|
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: 
+![State diagram](uploads/statediag.png)
 
 
 
