@@ -76,8 +76,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: 
+The database structure should be redone mostly because of the pairing association table.
+Many-to-many relationships with added info in the association table turned out to cause issues
+because of the need for a composite primary key. Because of this cascade behaviour is harder to implement
+so this whole pairing idea should be done differently, more in line with REST principles, addressability in particular.
+Otherwise the API is relatively expandable, so models for special diets or umbrella categories for recipes could be next.
 
 
 ## Lessons learnt
@@ -115,8 +119,11 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: 
+This whole project could have used a measure twice cut once approach. Due to a lack of time the whole thing was
+pretty hacked together which (surprise) probably took longer than a well-planned more meticulous approach. On the other hand this resulted in a
+rollercoaster what-not-to-do learning experience with poor results but a lot of practical experience of potential hazards in database
+and resource implementations. So basically everything would be done differently if I'd do it again.
 
 
 ## Comments about the project
@@ -154,8 +161,13 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: 
+Even the easier parts such as database implementation turned out to present difficulties when interacting with REST principles
+or other aspects of the course. The exercise material was comprehensive, easy to follow and in turn easy to implement. It was mostly
+in the project phase that difficulties emerged. The project was comprehensively difficult for me, not in small part due to being
+a rusty coder and having relatively limited time during the summer. Due to database design, resource design and client implementation being
+so interlinked it's difficult to differentiate the single hardest part of the project. Maybe reconciling those three things might be the
+greatest source of difficulty.
 
 
 ## Comments about the course
@@ -192,7 +204,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
+Keep the great examples and resources, the exercises were very helpful. Hard to say what should change since
+I found the project so challenging that any feedback would be colored by that fact. The regular more structured deadline-driven
+course implementation might have helped me here, so no notes from me really.
 
 
 ## Resources allocation
