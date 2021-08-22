@@ -300,9 +300,19 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+Addressability is achieved in all resources. Unique URIs present every resource, though in the
+case of the Recipe-Ingredient Pairing resource other ways of exposing this resource might have been more desirable.
 
+A uniform interface is presented except in the case of the Recipe-Ingredient Pairing resource, which betrays
+this principle thoroughly. The DELETE HTTP interface is non-standard.
+This isn't inherent in the design but is due to implementing a many-to-many
+relationship in SQLAlchemy and using its resource representation in a hurry without thorough planning.
+This would be the first thing to change. 
 
+Statelessness is achieved. No state information is used, the system operates on HTTP requests only, and responsive functionality such as pagination is not state-based.
+
+Connectedness is achieved but not optimal. Link relations could be a lot more logical and consistent to provide a better experience, but technically connectedness is not violated.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
