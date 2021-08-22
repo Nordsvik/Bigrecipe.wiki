@@ -147,7 +147,7 @@ Recingpairings (Association table)
 |ingredient_id|Integer||||PK, FK(ingredient.id)| 
 |amount|Integer||Amount of ingredient in this recipe|||
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: Relations at this stage represented in the Links section. PK=Primary Key, FK(id)=Foreign Key(foreign key id)
 
 ## Database implementation
 ---
