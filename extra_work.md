@@ -8,9 +8,8 @@
 <bloquote>
 Coverage report, not extra work
 </bloquote>
-![Coverage](uploads/coverage.png)
 </details>
-
+![Coverage](uploads/coverage.png)
 ---
 
 ---
