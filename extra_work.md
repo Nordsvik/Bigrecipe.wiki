@@ -6,12 +6,11 @@
 </summary>
 
 <bloquote>
-Coverage report, not extra work
+
 </bloquote>
 </details>
-![Coverage](uploads/coverage.png)
 ---
-
+![Coverage](uploads/coverage.png)
 ---
 <details>
 <summary>
