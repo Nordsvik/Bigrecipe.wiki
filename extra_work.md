@@ -6,12 +6,8 @@
 </summary>
 
 <bloquote>
-
 </bloquote>
 </details>
----
-![Coverage](uploads/coverage.png)
----
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria</strong>
@@ -24,7 +20,7 @@ You can get a maximum of 15 points. Those points can only be used if the student
 </details>
 
 ---
-
+![Coverage](uploads/coverage.png)
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
