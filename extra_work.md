@@ -6,7 +6,8 @@
 </summary>
 
 <bloquote>
-List here all what can be consired as extra work.
+Coverage report, not extra work
+![Coverage](uploads/coverage.png)
 </bloquote>
 
 </details>
